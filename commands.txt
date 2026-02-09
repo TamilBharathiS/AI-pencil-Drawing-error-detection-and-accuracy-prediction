@@ -1,0 +1,10 @@
+git clone <repo http link> ./   -- adhe folder la copy aidum
+git clone <http of repo>   --- subfolder la copy pannidum
+
+git pull  --- updates local to current branch status
+git checkout <branch>   --- changes to existing branch
+git checkout -b <branch>   --- create new branch and enter it
+
+git add .  -- puts everything on stage
+git commit -m " <msg> "  --- saves all changes to stage
+git push origin <branch>  --- pushes changes to to given branch

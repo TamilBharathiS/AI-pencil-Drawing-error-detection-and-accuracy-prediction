@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+  Dissimilar       0.90      1.00      0.94       111
+     Similar       1.00      0.79      0.88        61
+
+    accuracy                           0.92       172
+   macro avg       0.95      0.89      0.91       172
+weighted avg       0.93      0.92      0.92       172
